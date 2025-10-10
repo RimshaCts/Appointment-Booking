@@ -1,0 +1,6 @@
+@Appointment_Booking_HostAddress = http://localhost:5003
+
+GET {{Appointment_Booking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
