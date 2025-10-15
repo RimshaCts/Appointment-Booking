@@ -1,4 +1,5 @@
 ﻿using Appointment_Booking.Data;
+using Appointment_Booking.Exceptions;
 using Appointment_Booking.Models;
 using System.Collections.Generic;
 using System.Linq;
@@ -36,10 +37,33 @@ namespace Appointment_Booking.Repositories
 
         public Appointment BookAppointment(Appointment appointment)
         {
+            // Find the availability slot for the appointment
+            var availability = _context.Availabilities.FirstOrDefault(a => a.AvailabilityId == appointment.AvailabilityId);
+
+            // Check if the slot exists and is available
+            if (availability == null || availability.Status == Availability.AvailabilityStatus.Unavailable)
+            {
+               
+                throw new SlotUnavailableException();
+            }
+
+            // Change the availability status to Unavailable
+            availability.Status = Availability.AvailabilityStatus.Unavailable;
+            _context.Availabilities.Update(availability);
+
+            // Add the new appointment
             _context.Appointment.Add(appointment);
+
+            // Save both changes (availability update and new appointment) in a single transaction
             _context.SaveChanges();
             return appointment;
         }
+        //public Appointment BookAppointment(Appointment appointment)
+        //{
+        //    _context.Appointment.Add(appointment);
+        //    _context.SaveChanges();
+        //    return appointment;
+        //}
 
         public Appointment ChangeStatusToCompleted(int appointmentId)
         {

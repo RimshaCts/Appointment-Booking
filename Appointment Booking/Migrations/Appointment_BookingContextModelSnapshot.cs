@@ -58,6 +58,8 @@ namespace Appointment_Booking.Migrations
 
                     b.HasKey("AppointmentId");
 
+                    b.HasIndex("AvailabilityId");
+
                     b.ToTable("Appointment");
                 });
 
@@ -178,6 +180,33 @@ namespace Appointment_Booking.Migrations
                     b.ToTable("Locations");
                 });
 
+            modelBuilder.Entity("Appointment_Booking.Models.Notification", b =>
+                {
+                    b.Property<int>("NotificationId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("NotificationId"));
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Message")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("nvarchar(255)");
+
+                    b.Property<bool>("Read")
+                        .HasColumnType("bit");
+
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.HasKey("NotificationId");
+
+                    b.ToTable("Notification");
+                });
+
             modelBuilder.Entity("Appointment_Booking.Models.Patient", b =>
                 {
                     b.Property<int>("PatientId")
@@ -247,7 +276,18 @@ namespace Appointment_Booking.Migrations
 
                     b.HasKey("UserId");
 
-                    b.ToTable("User");
+                    b.ToTable("Users");
+                });
+
+            modelBuilder.Entity("Appointment_Booking.Models.Appointment", b =>
+                {
+                    b.HasOne("Appointment_Booking.Models.Availability", "Availability")
+                        .WithMany()
+                        .HasForeignKey("AvailabilityId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Availability");
                 });
 
             modelBuilder.Entity("Appointment_Booking.Models.Patient", b =>

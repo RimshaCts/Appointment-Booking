@@ -3,23 +3,25 @@
   "WorkspaceRootPath": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Appointment.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Availabilities.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Notification.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|c:\\users\\2439021\\source\\repos\\appointment booking\\appointment booking\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|solutionrelative:appointment booking\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Availabilities.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Appointment.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Patients.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+      "AbsoluteMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|c:\\users\\2439021\\source\\repos\\appointment booking\\appointment booking\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|solutionrelative:appointment booking\\models\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Doctors.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.User.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+      "AbsoluteMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|c:\\users\\2439021\\source\\repos\\appointment booking\\appointment booking\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|solutionrelative:appointment booking\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7ECD6D3C-7A39-4C4A-BF2E-C9E1865FF20F}|Appointment Booking\\Appointment Booking.csproj|c:\\users\\2439021\\source\\repos\\appointment booking\\appointment booking\\repositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,67 +35,73 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "dbo.Appointment [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Appointment.sql",
-              "ToolTip": "dbo.Appointment [Data]",
+              "DocumentIndex": 1,
+              "Title": "dbo.Notification [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Notification.sql",
+              "ToolTip": "dbo.Notification [Data]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-10T09:20:23.135Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "dbo.Availabilities [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Availabilities.sql",
-              "ToolTip": "dbo.Availabilities [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-10T09:19:58.317Z",
+              "WhenOpened": "2025-10-14T12:12:54.348Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "dbo.Doctors [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Doctors.sql",
-              "ToolTip": "dbo.Doctors [Data]",
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "Appointment Booking\\Models\\Appointment.cs",
+              "ToolTip": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Models\\Appointment.cs",
+              "RelativeToolTip": "Appointment Booking\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T12:07:57.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Availabilities [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Availabilities.sql",
+              "ToolTip": "dbo.Availabilities [Data]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-10T09:19:46.25Z",
+              "WhenOpened": "2025-10-14T12:04:38.201Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "dbo.Patients [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Patients.sql",
-              "ToolTip": "dbo.Patients [Data]",
+              "Title": "dbo.Appointment [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.Appointment.sql",
+              "ToolTip": "dbo.Appointment [Data]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-10T09:18:30.99Z",
+              "WhenOpened": "2025-10-14T12:03:52.963Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "dbo.User [Data]",
-              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Appointment_BookingContext_486182a9_50e7_469b_b992_bef1ea4614a4/True/SqlTable/dbo.User.sql",
-              "ToolTip": "dbo.User [Data]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-10-10T09:17:50.013Z",
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Appointment Booking\\Services\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "Appointment Booking\\Services\\AppointmentService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowDcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T11:50:08.912Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "AppointmentRepository.cs",
               "DocumentMoniker": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Repositories\\AppointmentRepository.cs",
               "RelativeDocumentMoniker": "Appointment Booking\\Repositories\\AppointmentRepository.cs",
               "ToolTip": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Repositories\\AppointmentRepository.cs",
               "RelativeToolTip": "Appointment Booking\\Repositories\\AppointmentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAswC4AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T06:54:08.768Z",
               "EditorCaption": ""
@@ -106,7 +114,7 @@
               "RelativeDocumentMoniker": "Appointment Booking\\Repositories\\IAppointmentRepository.cs",
               "ToolTip": "C:\\Users\\2439021\\source\\repos\\Appointment Booking\\Appointment Booking\\Repositories\\IAppointmentRepository.cs",
               "RelativeToolTip": "Appointment Booking\\Repositories\\IAppointmentRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABLAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-10T06:47:59.836Z",
               "EditorCaption": ""

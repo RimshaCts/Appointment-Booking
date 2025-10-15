@@ -21,6 +21,10 @@ builder.Services.AddDbContext<Appointment_BookingContext>(options =>
 // Register repositories and services
 builder.Services.AddScoped<IAppointmentRepository, AppointmentRepository>();
 builder.Services.AddScoped<IAppointmentService, AppointmentService>();
+//builder.Services.AddHostedService<AppointmentStatusUpdaterService>();
+builder.Services.AddScoped<INotificationRepository, NotificationRepository>();
+builder.Services.AddScoped<INotificationService, NotificationService>();
+
 
 var app = builder.Build();
 

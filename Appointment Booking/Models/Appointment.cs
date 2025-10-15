@@ -11,7 +11,7 @@ namespace Appointment_Booking.Models
 
         [ForeignKey("Patient")]
         public int PatientId { get; set; }
-        // public required Patient Patient { get; set; }
+        // public  Patient Patient { get; set; }
 
         [ForeignKey("Doctor")]
         public int DoctorId { get; set; }
@@ -19,7 +19,7 @@ namespace Appointment_Booking.Models
 
         [ForeignKey("Availability")]
         public int AvailabilityId { get; set; }
-        //public required Availability Availability { get; set; }
+        //public Availability Availability { get; set; }
 
         [Required]
         [DataType(DataType.Date)]

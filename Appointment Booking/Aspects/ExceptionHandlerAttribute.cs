@@ -31,6 +31,21 @@ namespace Appointment_Booking.Aspects
             {
                 context.Result = new BadRequestObjectResult(message);
             }
+            else if (exceptionType == typeof(NotificationNotFoundException))
+            {
+                context.Result = new NotFoundObjectResult(message);
+            }
+            else if (exceptionType == typeof(NotificationAlreadyReadException))
+            {
+                context.Result = new BadRequestObjectResult(message);
+            }
+            else if (exceptionType == typeof(NotificationCreationFailedException))
+            {
+                context.Result = new ObjectResult(message)
+                {
+                    StatusCode = 500
+                };
+            }
             else
             {
                 context.Result = new ObjectResult("An unexpected error occurred.")

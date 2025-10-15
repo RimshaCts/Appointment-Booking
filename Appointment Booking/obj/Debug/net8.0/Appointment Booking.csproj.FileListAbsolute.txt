@@ -260,3 +260,4 @@ C:\Users\2439021\source\repos\Appointment Booking\Appointment Booking\obj\Debug\
 C:\Users\2439021\source\repos\Appointment Booking\Appointment Booking\obj\Debug\net8.0\Appointment Booking.pdb
 C:\Users\2439021\source\repos\Appointment Booking\Appointment Booking\obj\Debug\net8.0\Appointment Booking.genruntimeconfig.cache
 C:\Users\2439021\source\repos\Appointment Booking\Appointment Booking\obj\Debug\net8.0\ref\Appointment Booking.dll
+C:\Users\2439021\source\repos\Appointment Booking\Appointment Booking\obj\Debug\net8.0\Appointment Booking.sourcelink.json
