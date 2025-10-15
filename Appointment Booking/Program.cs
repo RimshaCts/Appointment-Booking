@@ -1,6 +1,10 @@
+using Appointment_Booking.Aspects;
 using Appointment_Booking.Data;
 using Appointment_Booking.Repositories;
 using Appointment_Booking.Services;
+using HospitalAppointment.Repository;
+using HospitalAppointment.Service;
+using HospitalAppointment.Services;
 using Microsoft.EntityFrameworkCore;
 using System.Text.Json.Serialization;
 
@@ -10,7 +14,16 @@ builder.Services.AddControllers()
     .AddJsonOptions(options =>
     {
         options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
+        options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
+        options.JsonSerializerOptions.WriteIndented = true;
     });
+
+builder.Services.AddControllers(options =>
+{
+    options.Filters.Add<ExceptionHandlerAttribute>();
+});
+
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -21,6 +34,11 @@ builder.Services.AddDbContext<Appointment_BookingContext>(options =>
 // Register repositories and services
 builder.Services.AddScoped<IAppointmentRepository, AppointmentRepository>();
 builder.Services.AddScoped<IAppointmentService, AppointmentService>();
+builder.Services.AddScoped<IDoctorRepository, DoctorRepository>();
+builder.Services.AddScoped<IDoctorService, DoctorService>();
+builder.Services.AddScoped<ILocationRepository, LocationRepository>();
+builder.Services.AddScoped<ILocationService, LocationService>();
+
 
 var app = builder.Build();
 
